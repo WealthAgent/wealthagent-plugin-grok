@@ -1,9 +1,6 @@
 # WealthAgent for Grok Build
 
-**Preview only. Customer connections are unavailable.** This repository
-contains the public Grok Build source. Connecting requires a separately
-configured Build release. The hosted Grok connector at
-`https://mcp.wealthagent.ca` does not install the Build package.
+**Preview only. Customer connections are unavailable.**
 
 Review your saved retirement plans in Grok Build. Ask how much cash remains
 after expenses, see projected taxes or compare a plan with a saved scenario.
@@ -25,16 +22,16 @@ Quebec. Grok's terms and charges may apply.
 
 ## Connect when access is available
 
-1. Install the configured plugin in Grok Build. Check **Customize** for the
-   WealthAgent MCP server and seven skills covering plan review, scenario
-   comparison, cash flow, taxes, withdrawals, saved stress tests and estate
-   projections. If the host asks, check the skill's source before approving it.
+1. Install WealthAgent in Grok Build. Open **Customize** and look for the
+   WealthAgent connection at `https://mcp.wealthagent.ca`. The seven skills
+   cover plan review, scenario comparison, cash flow, taxes, withdrawals,
+   saved stress tests and estate projections.
 2. In WealthAgent, open **Manage account → Connections**. Review the privacy
    information and turn on **Grok**. If Grok is missing, this account cannot
    connect. Other applications have separate permissions.
 3. In Grok Build, authorize WealthAgent with the same account. Review each
-   requested permission. You do not need to enter an ID or secret. Never
-   enter a password or token in chat. Start by asking which plans you can review.
+   requested permission. Never enter a password or token in chat. Start by
+   asking which plans you can review.
 
 ## What you share
 

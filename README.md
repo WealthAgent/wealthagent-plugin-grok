@@ -1,25 +1,27 @@
 # WealthAgent for Grok
 
-See the [usage guide](grok/README.md) for eligibility, data sharing and
-examples. Grok Build uses the native manifest and remote endpoint in this directory. A configured release is required for sign-in. Hosted Grok connects to the service directly and does not install the Build plugin.
+**Preview · Customer connections are currently unavailable.**
 
-## Validate the public files
+Explore a saved Canadian retirement plan with Grok. Review projected income
+and taxes, see how withdrawals change over time or compare a saved scenario
+with your base plan.
 
-Use Node.js 26.8.2 and Task 3.53.1. Run `task verify` in this repository.
-The tests run offline without an account, network services or an adjacent
-checkout. The publisher manages authentication, submission and review
-separately. Keep those materials out of this repository.
+> Which account types fund my first five years of retirement, and what
+> minimum withdrawals apply?
 
-## Refresh the workflows
+Grok Build uses the WealthAgent plugin. In Grok chat, WealthAgent connects
+directly without a separate plugin installation.
 
-The MCP server owns the seven skills and the tool reference. Review the
-eight Markdown files before updating the export SHA-256 in `scripts/skills.mjs`.
-Import only the reviewed export. Keep changes out of generated files.
+## Access and privacy
 
-```sh
-task skills:sync -- /absolute/path/to/mcp-skills.json
-task skills:check -- /absolute/path/to/mcp-skills.json
-task verify
-```
+You need WealthAgent Plus or Premium and must be of legal age in Canada
+outside Quebec. For shared plans, both you and the plan owner must
+enable the same app.
+
+When connected, Grok can receive display names and financial details
+from your current and future plans, including eligible shared plans.
+Access is read-only. Forecasts are estimates based on your saved assumptions.
+
+[Grok Build setup and privacy guide](grok/README.md) · [Support](https://wealthagent.ca/contact/) · [Privacy](https://wealthagent.ca/privacy-policy/) · [Terms](https://wealthagent.ca/terms-of-service/)
 
 Copyright WealthAgent Inc. All rights reserved. The files and brand assets are proprietary.
