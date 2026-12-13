@@ -13,7 +13,11 @@ export function check(directory = root) {
   assert.deepEqual(JSON.parse(files.get('mcp.json')), { mcpServers: { wealthagent: { url: endpoint } } }, 'Only the public endpoint is allowed');
   const plugin = JSON.parse(files.get('.cursor-plugin/plugin.json'));
   assert.equal(plugin.name, 'wealthagent');
-  assert.equal(plugin.author.name, 'WealthAgent Inc.');
+  assert.deepEqual(plugin.author, { name: 'WealthAgent Inc.', email: 'support@wealthagent.ca' });
+  assert.equal(plugin.homepage, 'https://wealthagent.ca/');
+  assert.match(plugin.description, /read-only/i, 'Missing read-only disclosure');
+  assert(Array.isArray(plugin.keywords) && plugin.keywords.length &&
+    plugin.keywords.every(keyword => typeof keyword === 'string' && keyword.trim()), 'Invalid listing keywords');
   assert.match(plugin.version, /^\d+\.\d+\.\d+$/);
   assert.deepEqual(Object.keys(plugin).sort(), ['author', 'description', 'homepage', 'keywords', 'logo', 'name', 'version']);
   assert.equal(plugin.logo, icon);
