@@ -22,6 +22,6 @@ When connected, Grok can receive display names and financial details
 from your current and future plans, including eligible shared plans.
 Access is read-only. Forecasts are estimates based on your saved assumptions.
 
-[Grok Build setup and privacy guide](grok/README.md) · [Support](https://wealthagent.ca/contact/) · [Privacy](https://wealthagent.ca/privacy-policy/) · [Terms](https://wealthagent.ca/terms-of-service/)
+[Grok Build setup and privacy guide](grok/README.md) · [Support](https://wealthagent.ca/en-ca/contact/) · [Privacy](https://wealthagent.ca/privacy-policy/) · [Terms](https://wealthagent.ca/terms-of-service/)
 
 Copyright WealthAgent Inc. All rights reserved. The files and brand assets are proprietary.

@@ -19,7 +19,7 @@ export function check(directory = root) {
   assert.equal(plugin.logo, icon);
   const text = files.get('README.md').toString('utf8').replace(/\s+/g, ' ');
   assert([endpoint, 'Plus', 'Premium', 'outside Quebec', 'Connections', 'read-only',
-    'https://wealthagent.ca/privacy-policy/', 'https://wealthagent.ca/contact/'].every(term => text.includes(term)),
+    'https://wealthagent.ca/privacy-policy/', 'https://wealthagent.ca/en-ca/contact/'].every(term => text.includes(term)),
     'Missing public access or privacy information');
   for (const [name, bytes] of files) {
     if (name === icon) continue;
