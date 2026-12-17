@@ -17,8 +17,7 @@ change and are not guarantees.
 
 You need an existing [WealthAgent](https://wealthagent.ca/en-ca/) account with
 Plus or Premium access. Premium also lets you review saved recommendations and
-scenario changes. WealthAgent is for individuals of legal age in Canada outside
-Quebec. Grok's terms and charges may apply.
+scenario changes. WealthAgent is for individuals of legal age in Canada. Grok's terms and charges may apply.
 
 ## Connect when access is available
 

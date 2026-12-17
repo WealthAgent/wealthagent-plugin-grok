@@ -14,8 +14,7 @@ directly without a separate plugin installation.
 
 ## Access and privacy
 
-You need WealthAgent Plus or Premium and must be of legal age in Canada
-outside Quebec. For shared plans, both you and the plan owner must
+You need WealthAgent Plus or Premium and must be of legal age in Canada. For shared plans, both you and the plan owner must
 enable the same app.
 
 When connected, Grok can receive display names and financial details
