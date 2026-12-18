@@ -15,10 +15,9 @@ change and are not guarantees.
 - Which account types fund withdrawals under my saved strategy?
 - When did I last run a stress test and does it reflect the current plan?
 
-You need an existing [WealthAgent](https://wealthagent.ca/) account with
+You need an existing [WealthAgent](https://wealthagent.ca/en-ca/) account with
 Plus or Premium access. Premium also lets you review saved recommendations and
-scenario changes. WealthAgent is for individuals of legal age in Canada outside
-Quebec. Grok's terms and charges may apply.
+scenario changes. WealthAgent is for individuals of legal age in Canada. Grok's terms and charges may apply.
 
 ## Connect when access is available
 
@@ -51,4 +50,4 @@ assumption, save a scenario in WealthAgent first. WealthAgent provides
 self-directed retirement modelling and does not provide financial, investment,
 tax or legal advice.
 
-[Privacy](https://wealthagent.ca/privacy-policy/) · [Terms](https://wealthagent.ca/terms-of-service/) · [Support](https://wealthagent.ca/contact/)
+[Privacy](https://wealthagent.ca/privacy-policy/) · [Terms](https://wealthagent.ca/terms-of-service/) · [Support](https://wealthagent.ca/en-ca/contact/)

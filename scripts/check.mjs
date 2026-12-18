@@ -14,7 +14,7 @@ export function check(directory = root) {
   const plugin = JSON.parse(files.get('.cursor-plugin/plugin.json'));
   assert.equal(plugin.name, 'wealthagent');
   assert.deepEqual(plugin.author, { name: 'WealthAgent Inc.', email: 'support@wealthagent.ca' });
-  assert.equal(plugin.homepage, 'https://wealthagent.ca/');
+  assert.equal(plugin.homepage, 'https://wealthagent.ca/en-ca/');
   assert.match(plugin.description, /read-only/i, 'Missing read-only disclosure');
   assert(Array.isArray(plugin.keywords) && plugin.keywords.length &&
     plugin.keywords.every(keyword => typeof keyword === 'string' && keyword.trim()), 'Invalid listing keywords');
@@ -22,8 +22,8 @@ export function check(directory = root) {
   assert.deepEqual(Object.keys(plugin).sort(), ['author', 'description', 'homepage', 'keywords', 'logo', 'name', 'version']);
   assert.equal(plugin.logo, icon);
   const text = files.get('README.md').toString('utf8').replace(/\s+/g, ' ');
-  assert([endpoint, 'Plus', 'Premium', 'outside Quebec', 'Connections', 'read-only',
-    'https://wealthagent.ca/privacy-policy/', 'https://wealthagent.ca/contact/'].every(term => text.includes(term)),
+  assert([endpoint, 'Plus', 'Premium', 'legal age in Canada.', 'Connections', 'read-only',
+    'https://wealthagent.ca/privacy-policy/', 'https://wealthagent.ca/en-ca/contact/'].every(term => text.includes(term)),
     'Missing public access or privacy information');
   for (const [name, bytes] of files) {
     if (name === icon) continue;

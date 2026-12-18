@@ -13,6 +13,7 @@ test('checks public contact details, read-only disclosure and keywords', () => {
   const plugin = JSON.parse(readFileSync(file));
   for (const change of [
     { author: { name: plugin.author.name } }, { homepage: 'https://example.invalid/' },
+    { homepage: 'https://wealthagent.ca/' },
     { description: 'Review retirement plans.' }, { keywords: [] },
     { keywords: ['Canada', ' '] }, { keywords: 'Canada' },
   ]) {
