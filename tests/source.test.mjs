@@ -1,10 +1,26 @@
 import assert from 'node:assert/strict';
-import { appendFileSync, cpSync, mkdtempDisposableSync, symlinkSync, unlinkSync, writeFileSync } from 'node:fs';
+import { appendFileSync, cpSync, mkdtempDisposableSync, readFileSync, symlinkSync, unlinkSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import path from 'node:path';
 import test from 'node:test';
 import { check } from '../scripts/check.mjs';
 import { root, skills, verifyExport } from '../scripts/skills.mjs';
+
+test('checks public contact details, read-only disclosure and keywords', () => {
+  using copy = mkdtempDisposableSync(path.join(tmpdir(), 'grok-listing-'));
+  cpSync(root, copy.path, { recursive: true });
+  const file = path.join(copy.path, '.cursor-plugin/plugin.json');
+  const plugin = JSON.parse(readFileSync(file));
+  for (const change of [
+    { author: { name: plugin.author.name } }, { homepage: 'https://example.invalid/' },
+    { homepage: 'https://wealthagent.ca/' },
+    { description: 'Review retirement plans.' }, { keywords: [] },
+    { keywords: ['Canada', ' '] }, { keywords: 'Canada' },
+  ]) {
+    writeFileSync(file, JSON.stringify({ ...plugin, ...change }));
+    assert.throws(() => check(copy.path), assert.AssertionError);
+  }
+});
 
 test('rejects private files, credentials and unreviewed workflows', () => {
   using copy = mkdtempDisposableSync(path.join(tmpdir(), 'public-source-'));
